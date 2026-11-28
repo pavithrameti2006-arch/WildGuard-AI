@@ -1,0 +1,55 @@
+{
+  "source_file": "wildlife_observations_20261128_163403.csv",
+  "env_file": null,
+  "cell_size_deg": 0.5,
+  "min_obs_per_cell": 1,
+  "min_year": null,
+  "max_uncertainty_m": null,
+  "steps": [
+    {
+      "step": "Raw records loaded",
+      "rows": 47175
+    },
+    {
+      "step": "Removed missing species / coordinates",
+      "rows": 46971
+    },
+    {
+      "step": "Removed invalid coordinates (out of range, NaN, 0/0)",
+      "rows": 46971
+    },
+    {
+      "step": "Removed duplicate records",
+      "rows": 45194
+    }
+  ],
+  "null_counts_raw": {
+    "species": 204,
+    "lat": 0,
+    "lon": 0,
+    "year": 0,
+    "month": 832,
+    "day": 1446,
+    "country": 0,
+    "state": 18,
+    "basis_of_record": 0,
+    "uncertainty_m": 1070,
+    "license": 0,
+    "dataset_key": 0
+  },
+  "records_raw": 47175,
+  "records_clean": 45194,
+  "unique_species": 1725,
+  "grid_cells": 304,
+  "env_columns": [],
+  "license_counts": {
+    "CC0_1_0": 45194
+  },
+  "spark_version": "3.5.10",
+  "elapsed_seconds": 35.64,
+  "warnings": [
+    "Spark could not write grid_cells.parquet (Py4JJavaError); saved a single-file Parquet with pandas instead.",
+    "Parquet write failed for clean_records.parquet: An error occurred while calling o559.parquet.. On Windows this usually means winutils.exe / HADOOP_HOME is not set up."
+  ],
+  "finished_utc": "2026-11-28 11:13:47"
+}

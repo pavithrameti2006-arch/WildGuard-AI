@@ -1,0 +1,39 @@
+{
+  "k": 4,
+  "features": [
+    "log_observations",
+    "species_richness",
+    "shannon_index",
+    "years_with_records"
+  ],
+  "features_dropped": [],
+  "missing_values_filled_with_mean": {},
+  "seed": 42,
+  "max_iter": 50,
+  "init_mode": "k-means||",
+  "n_cells": 304,
+  "iterations_run": 11,
+  "wcss": 236.53694578224224,
+  "silhouette_mllib": 0.6735913865379054,
+  "silhouette_interpretation": "reasonable structure",
+  "cluster_sizes": {
+    "0": 162,
+    "1": 88,
+    "2": 38,
+    "3": 16
+  },
+  "elbow_k": 4,
+  "best_silhouette_k": 2,
+  "sklearn_crosscheck": {
+    "available": true,
+    "silhouette_euclidean": 0.537723689147839,
+    "davies_bouldin": 0.8313386208962043,
+    "calinski_harabasz": 412.3935273586297
+  },
+  "spark_version": "3.5.10",
+  "elapsed_seconds": 185.01,
+  "finished_utc": "2026-11-28 11:24:07",
+  "warnings": [
+    "Spark model files not saved (on Windows this needs winutils.exe): An error occurred while calling o2164.save."
+  ]
+}
